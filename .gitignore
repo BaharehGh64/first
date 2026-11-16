@@ -1,4 +1,1 @@
-*.log
-temp/
-.env
-.DS_Store
+test.log
